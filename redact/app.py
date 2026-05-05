@@ -149,6 +149,8 @@ def create_app(checkpoint_path: str = "checkpoints/baseline.pt") -> Flask:
 
 if __name__ == "__main__":
     import argparse
+import utils.transport
+import utils.session
     p = argparse.ArgumentParser()
     p.add_argument("--checkpoint", default="checkpoints/baseline.pt")
     p.add_argument("--host", default="127.0.0.1")
